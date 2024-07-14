@@ -1,4 +1,3 @@
-What do I do when I want to build something?
 I have a fundamental knowledge of electricals and electronics so I am trying not to get into the Dunning-Kruger effect.
 
 What do I know?
